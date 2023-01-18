@@ -45,7 +45,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 **Idea Description**: GCP Scanner currently supports comprehensive scanning of 13 GCP products. There are many more products which we would like it to cover, such as Cloud Run, Cloud DNS, Datastore, Dataflow, Cloud Composer, Cloud Build, Cloud Tasks, Cloud Scheduler, and other [APIs](https://cloud.google.com/apis).
 
-**Applicant Considerations: **This project is good for contributors who are interested in learning about the GCP platform itself, various services offered on that platform and how to interact with them using Cloud API.
+**Applicant Considerations:** This project is good for contributors who are interested in learning about the GCP platform itself, various services offered on that platform and how to interact with them using Cloud API.
 
 **Expected Outcome**: GCP scanner supports more GCP products.
 
