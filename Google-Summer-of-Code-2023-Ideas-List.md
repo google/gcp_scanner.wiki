@@ -7,7 +7,7 @@ Welcome to the gcp_scanner wiki!
 
 **Idea Description**: Currently, we have one giant scanning [loop](https://github.com/google/gcp_scanner/blob/main/scanner.py#L44) from where we launch GCP resource crawlers. We need to split each crawler into individual modules with proper error handling that will improve code readability and quality. We can leverage python classes for the state of execution control, config parsing and enabling/disabling certain functionality in the scanner.
 
-**Applicant Considerations:** This is a good project for contributors who want to establish good Python coding practices and overall code hygiene.# 
+**Applicant Considerations:** This is a good project for contributors who want to establish good Python coding practices and overall code hygiene.
 
 **Expected Outcome**: All functions in crawl.py are split into individual Python classes, the main loop is split into individual functions with proper error handling per each function call.
 
@@ -29,10 +29,15 @@ Welcome to the gcp_scanner wiki!
 * implement negative unit tests.
 
 **Applicant Considerations:** The project could be a good learning opportunity for any contributor interested in code quality enhancement through proper testing, software development lifecycle and Github Actions.
-**Expected Outcome**:** **Improved code coverage and less test failures.
+
+**Expected Outcome**: Improved code coverage and less test failures.
+
 **Preferred Skills**: Python, experience with Github Actions and software testing.
-**Possible Mentors: **under@
+
+**Possible Mentors:** under@
+
 **Project Size:** 175h-350h
+
 **Difficulty Rating**: Medium-Hard
 
 
@@ -57,13 +62,13 @@ Welcome to the gcp_scanner wiki!
 
 **Idea Description**: GCP Scanner does not support parallel enumeration of GCP resources and parallel scanning of GCP targets. This project is aimed to address this shortcoming. There might also be a need to perform light-weight refactoring to enable parallelization.
 
-**Applicant Considerations: **The project is good for candidates who want to get experience with software parallelization in Python. 
+**Applicant Considerations:** The project is good for candidates who want to get experience with software parallelization in Python. 
 
 **Expected Outcome**: GCP Scanner supports both parallel scanning of GCP resources and scan target parallelism.
 
 **Preferred Skills**: Python, good understanding of software parallelism.
 
-**Possible Mentors: **TBD
+**Possible Mentors:** TBD
 
 **Project Size**: 175h
 
@@ -75,11 +80,12 @@ Welcome to the gcp_scanner wiki!
 **Idea Description**: GCP scanner saves results in JSON files on disk. We currently recommend using [gron](https://github.com/tomnomnom/gron) Linux tool for parsing results in the terminal. This is not always convenient especially for large scans. In this project, the candidate is offered to implement a visualization tool capable of parsing and rendering GCP Scanner results in a convenient UI with search capabilities and ability to visualize interaction between GCP project resources. There are a couple of tools/frameworks to look for inspiration such as [neo4j in BloodHound](https://bloodhound.readthedocs.io/en/latest/data-analysis/bloodhound-gui.html), [cytoscape](https://cytoscape.org/) in [Azure Stormspotter](https://github.com/Azure/Stormspotter) or [GoJS for nmap in-browser results visualization](https://github.com/tedsluis/nmap). Another option would be to generate dot files for Graphviz and convert them into SVG with annotation and/or navigation. 
 
 **Applicant Considerations:** This is quite an ambitious project requiring contributors to quickly get familiar with various data visualization frameworks and ways to implement solutions on top of them. On the other hand, contributors will be able to work more independently and often use their own best judgment on what/how to implement certain functionality.
+
 **Expected Outcome:** A tool capable of reading GCP Scanner results, rendering that result into UI (browser or standalone tool) with search and resource interaction features.
 
 **Preferred Skills**: Experience with any data visualization framework.
 
-**Possible Mentors: **zetatwo@
+**Possible Mentors:** zetatwo@
 
 **Project Size**: 350h
 
