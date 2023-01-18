@@ -2,6 +2,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 # Ideas Description
 
+Please note that we follow [Google Python Coding Style Guide](https://google.github.io/styleguide/pyguide.html).
 
 ## 1. Code Refactoring
 
