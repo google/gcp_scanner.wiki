@@ -1,1 +1,1 @@
-Welcome to the gcp_scanner wiki!
+Welcome to the GCP Scanner wiki page!
