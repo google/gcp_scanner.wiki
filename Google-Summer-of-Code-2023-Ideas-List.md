@@ -1,4 +1,4 @@
-Welcome to the gcp_scanner wiki!
+Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited you are here and encourage you to read through our ideas list and consider applying to our organization.
 
 # Ideas Description
 
