@@ -21,7 +21,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 ## 2. Enhancing GCP Scanner Tests
 
-**Idea Description:** Currently, GCP Scanner relies on Github Actions to perform functional and unit tests. Those tests cover the scanner's basic functionality but ~30% of code base and corner cases are still not covered. Moreover, we rely on GCP API volatile results to identify whether the test was successful or not which often leads to flakiness. The goal of this project is to improve the GCP Scanner test suite. More specifically we plan to
+**Idea Description:** Currently, GCP Scanner relies on [Github Actions](https://github.com/google/gcp_scanner/actions) to perform functional and unit tests. Those tests cover the scanner's basic functionality but ~30% of code base and corner cases are still not covered. Moreover, we rely on GCP API volatile results to identify whether the test was successful or not which often leads to flakiness. The goal of this project is to improve the GCP Scanner test suite. More specifically we plan to
 
 * split unit tests into individual functions;
 * implement unit test for currently uncovered functionality such as impersonation, OAuth2 tokens, service account credentials;
