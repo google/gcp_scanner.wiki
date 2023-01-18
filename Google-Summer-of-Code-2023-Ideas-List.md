@@ -40,6 +40,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 **Difficulty Rating**: Medium-Hard
 
+**Reference**: Please navigate to our [GCP Scanner Testing wiki page](https://github.com/google/gcp_scanner/wiki/GCP-Scanner-Testing) to learn more.
 
 ## 3. Support More GCP Resources
 
