@@ -13,7 +13,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 **Preferred Skills**: Python and its best coding practices.
 
-**Mentors:** gjeanne@, under@
+**Mentors:** Guillaume Jeanne, Jacob Butler
 
 **Project Size**: 175h-350h
 
@@ -34,7 +34,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 **Preferred Skills**: Python, experience with Github Actions and software testing.
 
-**Possible Mentors:** under@
+**Possible Mentors:** Jacob Butler
 
 **Project Size:** 175h-350h
 
@@ -51,7 +51,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 **Preferred Skills**: Python, GCP API
 
-**Possible Mentors: **under@, gjeanne@
+**Possible Mentors**: Jacob Butler, Guillaume Jeanne
 
 **Project Size**: 175h-350h
 
@@ -85,7 +85,7 @@ Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited
 
 **Preferred Skills**: Experience with any data visualization framework.
 
-**Possible Mentors:** zetatwo@
+**Possible Mentors:** Calle Svensson
 
 **Project Size**: 350h
 
