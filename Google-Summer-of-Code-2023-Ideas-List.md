@@ -70,7 +70,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Preferred Skills**: Python, good understanding of software parallelism.
 
-**Possible Mentors:** TBD
+**Possible Mentors:** Maksim Shudrak
 
 **Project Size**: 175h
 
@@ -87,7 +87,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Preferred Skills**: Experience with any data visualization framework.
 
-**Possible Mentors:** Calle Svensson
+**Possible Mentors:** Calle Svensson, Maksim Shudrak
 
 **Project Size**: 350h
 
