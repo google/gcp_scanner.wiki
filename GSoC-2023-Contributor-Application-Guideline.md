@@ -1,4 +1,4 @@
-TODO: application process
+This page is WIP.
 
 * Candidate name
 
