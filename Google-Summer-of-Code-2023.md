@@ -1,4 +1,38 @@
-Welcome to the GCP Scanner Google Summer of Code 2023 Ideas List! We are excited you are here and encourage you to read through our ideas list and consider applying to our organization.
+This page is WIP.
+
+Welcome to the GCP Scanner Google Summer of Code 2023! We are excited you are here and encourage you to read through our ideas list and consider applying to our organization.
+
+# Introduction
+
+# Application Guideline
+
+Candidate name
+
+Proposal Title
+
+Abstract (150 words max)
+
+Detailed Proposal Description (1000 words max)
+
+Previous work
+
+Link to prototypes, Github profile and open-source contributions
+
+Bibliography
+
+Past GSoC results
+
+Resume
+
+Academic studies, previous work experience, internships
+
+Open-source projects
+
+Summer plan
+
+Any other commitments, vacation, holidays?
+
+Will you be available for full-time work during the GSoC timeslot?
 
 # Ideas Description
 
