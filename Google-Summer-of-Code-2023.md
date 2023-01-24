@@ -9,7 +9,7 @@ Our tool comprehensively covers various Google Cloud and our ultimate goal is to
 The application process consist of the following steps:
 
 1. Ask to join [GCP Scanner Google Group](https://groups.google.com/g/gcp-scanner).
-2. Get familiar with the scanner codebase and optionally submit PR for one of the issues described [here].(https://github.com/google/gcp_scanner/issues)
+2. Get familiar with the scanner codebase and optionally submit PR for one of the issues described [here](https://github.com/google/gcp_scanner/issues).
 3. Choose the project you want to work on from the [list](https://github.com/google/gcp_scanner/wiki/Google-Summer-of-Code-2023#ideas-description).
 4. Submit the application/proposal including all requirements at the Google Summer of Code 2023 Site. Please use the template provided below.
 5. If you have any questions you can reach out project organizers in the [GCP Scanner Google Group](https://groups.google.com/g/gcp-scanner), sending email to (gcp_scanner@google.com), and directly at [Twitter](https://twitter.com/MShudrak).
