@@ -2,7 +2,7 @@
 
 Welcome to the GCP Scanner Google Summer of Code 2023! We are excited you are here and encourage you to read through our ideas list and consider applying to our organization. GCP Scanner is a relatively new project without large legacy code base. You will be able to learn and see how such type of projects grow and get an opportunity to influence that growth.
 
-Our tool comprehensively covers various Google Cloud and our ultimate goal is to cover all Google Cloud services. By working on that project, you will have a chance to get more familiar with Gogle Cloud along with impriving the scanner and having open-source contribution experience.
+Our tool comprehensively covers various Google Cloud products and our ultimate goal is to cover all Google Cloud services. By working on that project, you will have a chance to get more familiar with Gogle Cloud along with improving the scanner and having open-source contribution experience.
 
 # Application Guideline
 
