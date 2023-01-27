@@ -46,7 +46,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Preferred Skills**: Python and its best coding practices.
 
-**Mentors:** Guillaume Jeanne, Jacob Butler
+**Mentors:** Guillaume, underhill@
 
 **Project Size**: 175h-350h
 
@@ -67,7 +67,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Preferred Skills**: Python, experience with Github Actions and software testing.
 
-**Possible Mentors:** Jacob Butler
+**Possible Mentors:** underhill@, Benjamin Donnelly
 
 **Project Size:** 175h-350h
 
@@ -85,7 +85,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Preferred Skills**: Python, GCP API
 
-**Possible Mentors**: Jacob Butler, Guillaume Jeanne
+**Possible Mentors**: underhill@, Guillaume
 
 **Project Size**: 175h-350h
 
@@ -102,7 +102,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Preferred Skills**: Python, good understanding of software parallelism.
 
-**Possible Mentors:** Maksim Shudrak
+**Possible Mentors:** Maksim Shudrak, Benjamin Donnelly
 
 **Project Size**: 175h
 
@@ -119,7 +119,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Preferred Skills**: Experience with any data visualization framework.
 
-**Possible Mentors:** Calle Svensson, Maksim Shudrak
+**Possible Mentors:** zetatwo@, Maksim Shudrak
 
 **Project Size**: 350h
 
