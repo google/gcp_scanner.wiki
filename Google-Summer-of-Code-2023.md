@@ -14,6 +14,8 @@ The application process consist of the following steps:
 4. Submit the application/proposal for selected project including all requirements at the Google Summer of Code 2023 Site. Please use the template provided below.
 5. If you have any questions you can reach out project organizers in the [GCP Scanner Google Group](https://groups.google.com/g/gcp-scanner), sending email to (gcp_scanner@google.com), and directly at [Twitter](https://twitter.com/MShudrak).
 
+We strongly encourage potential applicants to get familiar with GCP Scanner codebase and contribute to one of the [Good First Issue](https://github.com/google/gcp_scanner/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) listed.
+
 ## Application Template
 ```
 Candidate name
