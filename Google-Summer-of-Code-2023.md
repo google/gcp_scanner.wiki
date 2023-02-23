@@ -38,23 +38,7 @@ Will you be available for full-time work during the GSoC timeslot?
 
 Please note that we follow [Google Python Coding Style Guide](https://google.github.io/styleguide/pyguide.html).
 
-## 1. Code Refactoring
-
-**Idea Description**: Currently, we have one giant scanning [loop](https://github.com/google/gcp_scanner/blob/main/scanner.py#L44) from where we launch GCP resource crawlers. We need to split each crawler into individual modules with proper error handling that will improve code readability and quality. We can leverage python classes for the state of execution control, config parsing and enabling/disabling certain functionality in the scanner.
-
-**Applicant Considerations:** This is a good project for contributors who want to establish good Python coding practices and overall code hygiene.
-
-**Expected Outcome**: All functions in crawl.py are split into individual Python classes, the main loop is split into individual functions with proper error handling per each function call.
-
-**Preferred Skills**: Python and its best coding practices.
-
-**Mentors:** Guillaume, underhill@
-
-**Project Size**: 175h-350h
-
-**Difficulty Rating**: Medium-Hard
-
-## 2. Enhancing GCP Scanner Tests
+## 1. Enhancing GCP Scanner Tests
 
 **Idea Description:** Currently, GCP Scanner relies on [Github Actions](https://github.com/google/gcp_scanner/actions) to perform functional and unit tests. Those tests cover the scanner's basic functionality but ~30% of code base and corner cases are still not covered. Moreover, we rely on GCP API volatile results to identify whether the test was successful or not which often leads to flakiness. The goal of this project is to improve the GCP Scanner test suite. More specifically we plan to
 
@@ -71,30 +55,13 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Possible Mentors:** underhill@, Benjamin Donnelly
 
-**Project Size:** 175h-350h
+**Project Size:** 175h
 
-**Difficulty Rating**: Medium-Hard
+**Difficulty Rating**: Medium
 
 **Reference**: Please navigate to our [GCP Scanner Testing wiki page](https://github.com/google/gcp_scanner/wiki/GCP-Scanner-Testing) to learn more.
 
-## 3. Support More GCP Resources
-
-**Idea Description**: GCP Scanner currently supports comprehensive scanning of 13 GCP products. There are many more products which we would like it to cover, such as Cloud Run, Cloud DNS, Datastore, Dataflow, Cloud Composer, Cloud Build, Cloud Tasks, Cloud Scheduler, and other [APIs](https://cloud.google.com/apis).
-
-**Applicant Considerations:** This project is good for contributors who are interested in learning about the GCP platform itself, various services offered on that platform and how to interact with them using Cloud API.
-
-**Expected Outcome**: GCP scanner supports more GCP products.
-
-**Preferred Skills**: Python, GCP API
-
-**Possible Mentors**: underhill@, Guillaume
-
-**Project Size**: 175h-350h
-
-**Difficulty Rating**: Easy
-
-
-## 4. Parallelization
+## 2. Parallelization
 
 **Idea Description**: GCP Scanner does not support parallel enumeration of GCP resources and parallel scanning of GCP targets. This project is aimed to address this shortcoming. There might also be a need to perform light-weight refactoring to enable parallelization.
 
@@ -110,8 +77,24 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Difficulty Rating**: Medium
 
+## 3. Support More GCP Resources
 
-## 5. Results Visualization
+**Idea Description**: GCP Scanner currently supports comprehensive scanning of 13 GCP products. There are many more products which we would like it to cover, such as Cloud Run, Cloud DNS, Datastore, Dataflow, Cloud Composer, Cloud Build, Cloud Tasks, Cloud Scheduler, and other [APIs](https://cloud.google.com/apis).
+
+**Applicant Considerations:** This project is good for contributors who are interested in learning about the GCP platform itself, various services offered on that platform and how to interact with them using Cloud API.
+
+**Expected Outcome**: GCP scanner supports more GCP products.
+
+**Preferred Skills**: Python, GCP API
+
+**Possible Mentors**: underhill@, Guillaume
+
+**Project Size**: 175h-350h
+
+**Difficulty Rating**: Easy-Medium
+
+
+## 4. Results Visualization
 
 **Idea Description**: GCP scanner saves results in JSON files on disk. We currently recommend using [gron](https://github.com/tomnomnom/gron) Linux tool for parsing results in the terminal. This is not always convenient especially for large scans. In this project, the candidate is offered to implement a visualization tool capable of parsing and rendering GCP Scanner results in a convenient UI with search capabilities and ability to visualize interaction between GCP project resources. There are a couple of tools/frameworks to look for inspiration such as [neo4j in BloodHound](https://bloodhound.readthedocs.io/en/latest/data-analysis/bloodhound-gui.html), [cytoscape](https://cytoscape.org/) in [Azure Stormspotter](https://github.com/Azure/Stormspotter) or [GoJS for nmap in-browser results visualization](https://github.com/tedsluis/nmap). Another option would be to generate dot files for Graphviz and convert them into SVG with annotation and/or navigation. 
 
@@ -126,6 +109,22 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 **Project Size**: 350h
 
 **Difficulty Rating**: Hard
+
+## 5. Code Refactoring
+
+**Idea Description**: Currently, we have one giant scanning [loop](https://github.com/google/gcp_scanner/blob/main/scanner.py#L44) from where we launch GCP resource crawlers. We need to split each crawler into individual modules with proper error handling that will improve code readability and quality. We can leverage python classes for the state of execution control, config parsing and enabling/disabling certain functionality in the scanner.
+
+**Applicant Considerations:** This is a good project for contributors who want to establish good Python coding practices and overall code hygiene.
+
+**Expected Outcome**: All functions in crawl.py are split into individual Python classes, the main loop is split into individual functions with proper error handling per each function call.
+
+**Preferred Skills**: Python and its best coding practices.
+
+**Mentors:** Guillaume, underhill@
+
+**Project Size**: 175h
+
+**Difficulty Rating**: Medium
 
 ## Other Ideas
 
