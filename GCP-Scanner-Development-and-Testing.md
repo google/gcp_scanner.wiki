@@ -2,7 +2,7 @@
 
 Below we describe how GCP Scanner implements functional and unit testing using GCP infrastructure.
 
-We rely on Github Actions to run unit and functional testing and use a self-hosting to actually test GCP Scanner. The workflow implementation can be found [here](https://github.com/google/gcp_scanner/actions/runs/3952114177/workflow). We deploy GCP Scanner on a self-hosted GCP VM and launch `pylint` to check that submitted code follow PEP8, the Python style guide and `pytest` to actually execute all tests.
+We rely on Github Actions to run unit and functional testing and use a self-hosting to actually test GCP Scanner. The workflow implementation can be found [here](https://github.com/google/gcp_scanner/actions/runs/3952114177/workflow). We deploy GCP Scanner on a self-hosted GCP VM and launch `pylint` with [pylintrc](https://google.github.io/styleguide/pylintrc) to check that submitted code follow [Google Python Code Style Guideline](https://google.github.io/styleguide/pyguide.html) and `pytest` to actually execute all tests.
 
 There are two Python modules from where tests are launched: `test_acceptance.py` and `test_unit.py`. 
 
