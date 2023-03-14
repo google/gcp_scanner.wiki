@@ -38,7 +38,23 @@ Will you be available for full-time work during the GSoC timeslot?
 
 Please note that we follow [Google Python Coding Style Guide](https://google.github.io/styleguide/pyguide.html).
 
-## 1. Enhancing GCP Scanner Tests
+## 1. Support More GCP Resources
+
+**Idea Description**: GCP Scanner currently supports comprehensive scanning of 13 GCP products. There are many more products which we would like it to cover, such as Cloud Run, Cloud DNS, Datastore, Dataflow, Cloud Composer, Cloud Build, Cloud Tasks, Cloud Scheduler, and other [APIs](https://cloud.google.com/apis).
+
+**Applicant Considerations:** This project is good for contributors who are interested in learning about the GCP platform itself, various services offered on that platform and how to interact with them using Cloud API.
+
+**Expected Outcome**: GCP scanner supports more GCP products.
+
+**Preferred Skills**: Python, GCP API
+
+**Possible Mentors**: underhill@, Guillaume
+
+**Project Size**: 175h-350h
+
+**Difficulty Rating**: Easy-Medium
+
+## 2. Enhancing GCP Scanner Tests
 
 **Idea Description:** Currently, GCP Scanner relies on [Github Actions](https://github.com/google/gcp_scanner/actions) to perform functional and unit tests. Those tests cover the scanner's basic functionality but ~30% of code base and corner cases are still not covered. Moreover, we rely on GCP API volatile results to identify whether the test was successful or not which often leads to flakiness. The goal of this project is to improve the GCP Scanner test suite. More specifically we plan to
 
@@ -61,7 +77,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Reference**: Please navigate to our [GCP Scanner Testing wiki page](https://github.com/google/gcp_scanner/wiki/GCP-Scanner-Testing) to learn more.
 
-## 2. Parallelization
+## 3. Parallelization
 
 **Idea Description**: GCP Scanner does not support parallel enumeration of GCP resources and parallel scanning of GCP targets. This project is aimed to address this shortcoming. There might also be a need to perform light-weight refactoring to enable parallelization.
 
@@ -76,22 +92,6 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 **Project Size**: 175h
 
 **Difficulty Rating**: Medium
-
-## 3. Support More GCP Resources
-
-**Idea Description**: GCP Scanner currently supports comprehensive scanning of 13 GCP products. There are many more products which we would like it to cover, such as Cloud Run, Cloud DNS, Datastore, Dataflow, Cloud Composer, Cloud Build, Cloud Tasks, Cloud Scheduler, and other [APIs](https://cloud.google.com/apis).
-
-**Applicant Considerations:** This project is good for contributors who are interested in learning about the GCP platform itself, various services offered on that platform and how to interact with them using Cloud API.
-
-**Expected Outcome**: GCP scanner supports more GCP products.
-
-**Preferred Skills**: Python, GCP API
-
-**Possible Mentors**: underhill@, Guillaume
-
-**Project Size**: 175h-350h
-
-**Difficulty Rating**: Easy-Medium
 
 
 ## 4. Results Visualization
