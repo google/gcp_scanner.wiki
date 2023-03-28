@@ -54,7 +54,23 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Difficulty Rating**: Easy-Medium
 
-## 2. Enhancing GCP Scanner Tests
+## 2. Parallelization
+
+**Idea Description**: GCP Scanner does not support parallel enumeration of GCP resources and parallel scanning of GCP targets. This project is aimed to address this shortcoming. There might also be a need to perform light-weight refactoring to enable parallelization.
+
+**Applicant Considerations:** The project is good for candidates who want to get experience with software parallelization in Python. 
+
+**Expected Outcome**: GCP Scanner supports both parallel scanning of GCP resources and scan target parallelism.
+
+**Preferred Skills**: Python, good understanding of software parallelism.
+
+**Possible Mentors:** Maksim Shudrak, Benjamin Donnelly
+
+**Project Size**: 175h
+
+**Difficulty Rating**: Medium
+
+## 3. Enhancing GCP Scanner Tests
 
 **Idea Description:** Currently, GCP Scanner relies on [Github Actions](https://github.com/google/gcp_scanner/actions) to perform functional and unit tests. Those tests cover the scanner's basic functionality but ~30% of code base and corner cases are still not covered. Moreover, we rely on GCP API volatile results to identify whether the test was successful or not which often leads to flakiness. The goal of this project is to improve the GCP Scanner test suite. More specifically we plan to
 
@@ -76,23 +92,6 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 **Difficulty Rating**: Medium
 
 **Reference**: Please navigate to our [GCP Scanner Testing wiki page](https://github.com/google/gcp_scanner/wiki/GCP-Scanner-Testing) to learn more.
-
-## 3. Parallelization
-
-**Idea Description**: GCP Scanner does not support parallel enumeration of GCP resources and parallel scanning of GCP targets. This project is aimed to address this shortcoming. There might also be a need to perform light-weight refactoring to enable parallelization.
-
-**Applicant Considerations:** The project is good for candidates who want to get experience with software parallelization in Python. 
-
-**Expected Outcome**: GCP Scanner supports both parallel scanning of GCP resources and scan target parallelism.
-
-**Preferred Skills**: Python, good understanding of software parallelism.
-
-**Possible Mentors:** Maksim Shudrak, Benjamin Donnelly
-
-**Project Size**: 175h
-
-**Difficulty Rating**: Medium
-
 
 ## 4. Results Visualization
 
