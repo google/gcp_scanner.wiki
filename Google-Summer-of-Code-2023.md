@@ -86,7 +86,27 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Difficulty Rating**: Hard
 
-## 4. Enhancing GCP Scanner Tests
+## 4. Code Refactoring
+
+**Idea Description**: Currently, we have one giant scanning [loop](https://github.com/google/gcp_scanner/blob/main/scanner.py#L44) from where we launch GCP resource crawlers. We need to split each crawler into individual modules with proper error handling that will improve code readability and quality. We can leverage python classes for the state of execution control, config parsing and enabling/disabling certain functionality in the scanner.
+
+**Applicant Considerations:** This is a good project for contributors who want to establish good Python coding practices and overall code hygiene.
+
+**Expected Outcome**: All functions in crawl.py are split into individual Python classes, the main loop is split into individual functions with proper error handling per each function call.
+
+**Preferred Skills**: Python and its best coding practices.
+
+**Mentors:** Guillaume, underhill@
+
+**Project Size**: 175h
+
+**Difficulty Rating**: Medium
+
+## Other Ideas
+
+We are open to any other ideas not listed here. Please describe the idea in your application but make sure it is appropriately sized for a 175 or 350 hours project.
+
+## 5. Enhancing GCP Scanner Tests
 
 **Idea Description:** Currently, GCP Scanner relies on [Github Actions](https://github.com/google/gcp_scanner/actions) to perform functional and unit tests. Those tests cover the scanner's basic functionality but ~30% of code base and corner cases are still not covered. Moreover, we rely on GCP API volatile results to identify whether the test was successful or not which often leads to flakiness. The goal of this project is to improve the GCP Scanner test suite. More specifically we plan to
 
@@ -108,23 +128,3 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 **Difficulty Rating**: Medium
 
 **Reference**: Please navigate to our [GCP Scanner Testing wiki page](https://github.com/google/gcp_scanner/wiki/GCP-Scanner-Testing) to learn more.
-
-## 5. Code Refactoring
-
-**Idea Description**: Currently, we have one giant scanning [loop](https://github.com/google/gcp_scanner/blob/main/scanner.py#L44) from where we launch GCP resource crawlers. We need to split each crawler into individual modules with proper error handling that will improve code readability and quality. We can leverage python classes for the state of execution control, config parsing and enabling/disabling certain functionality in the scanner.
-
-**Applicant Considerations:** This is a good project for contributors who want to establish good Python coding practices and overall code hygiene.
-
-**Expected Outcome**: All functions in crawl.py are split into individual Python classes, the main loop is split into individual functions with proper error handling per each function call.
-
-**Preferred Skills**: Python and its best coding practices.
-
-**Mentors:** Guillaume, underhill@
-
-**Project Size**: 175h
-
-**Difficulty Rating**: Medium
-
-## Other Ideas
-
-We are open to any other ideas not listed here. Please describe the idea in your application but make sure it is appropriately sized for a 175 or 350 hours project.
