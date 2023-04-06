@@ -70,7 +70,23 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Difficulty Rating**: Medium
 
-## 3. Enhancing GCP Scanner Tests
+## 3. Results Visualization
+
+**Idea Description**: GCP scanner saves results in JSON files on disk. We currently recommend using [gron](https://github.com/tomnomnom/gron) Linux tool for parsing results in the terminal. This is not always convenient especially for large scans. In this project, the candidate is offered to implement a visualization tool capable of parsing and rendering GCP Scanner results in a convenient UI with search capabilities and ability to visualize interaction between GCP project resources. There are a couple of tools/frameworks to look for inspiration such as [neo4j in BloodHound](https://bloodhound.readthedocs.io/en/latest/data-analysis/bloodhound-gui.html), [cytoscape](https://cytoscape.org/) in [Azure Stormspotter](https://github.com/Azure/Stormspotter) or [GoJS for nmap in-browser results visualization](https://github.com/tedsluis/nmap). Another option would be to generate dot files for Graphviz and convert them into SVG with annotation and/or navigation. 
+
+**Applicant Considerations:** This is quite an ambitious project requiring contributors to quickly get familiar with various data visualization frameworks and ways to implement solutions on top of them. On the other hand, contributors will be able to work more independently and often use their own best judgment on what/how to implement certain functionality.
+
+**Expected Outcome:** A tool capable of reading GCP Scanner results, rendering that result into UI (browser or standalone tool) with search and resource interaction features.
+
+**Preferred Skills**: Experience with any data visualization framework.
+
+**Possible Mentors:** zetatwo@, Maksim Shudrak
+
+**Project Size**: 350h
+
+**Difficulty Rating**: Hard
+
+## 4. Enhancing GCP Scanner Tests
 
 **Idea Description:** Currently, GCP Scanner relies on [Github Actions](https://github.com/google/gcp_scanner/actions) to perform functional and unit tests. Those tests cover the scanner's basic functionality but ~30% of code base and corner cases are still not covered. Moreover, we rely on GCP API volatile results to identify whether the test was successful or not which often leads to flakiness. The goal of this project is to improve the GCP Scanner test suite. More specifically we plan to
 
@@ -92,22 +108,6 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 **Difficulty Rating**: Medium
 
 **Reference**: Please navigate to our [GCP Scanner Testing wiki page](https://github.com/google/gcp_scanner/wiki/GCP-Scanner-Testing) to learn more.
-
-## 4. Results Visualization
-
-**Idea Description**: GCP scanner saves results in JSON files on disk. We currently recommend using [gron](https://github.com/tomnomnom/gron) Linux tool for parsing results in the terminal. This is not always convenient especially for large scans. In this project, the candidate is offered to implement a visualization tool capable of parsing and rendering GCP Scanner results in a convenient UI with search capabilities and ability to visualize interaction between GCP project resources. There are a couple of tools/frameworks to look for inspiration such as [neo4j in BloodHound](https://bloodhound.readthedocs.io/en/latest/data-analysis/bloodhound-gui.html), [cytoscape](https://cytoscape.org/) in [Azure Stormspotter](https://github.com/Azure/Stormspotter) or [GoJS for nmap in-browser results visualization](https://github.com/tedsluis/nmap). Another option would be to generate dot files for Graphviz and convert them into SVG with annotation and/or navigation. 
-
-**Applicant Considerations:** This is quite an ambitious project requiring contributors to quickly get familiar with various data visualization frameworks and ways to implement solutions on top of them. On the other hand, contributors will be able to work more independently and often use their own best judgment on what/how to implement certain functionality.
-
-**Expected Outcome:** A tool capable of reading GCP Scanner results, rendering that result into UI (browser or standalone tool) with search and resource interaction features.
-
-**Preferred Skills**: Experience with any data visualization framework.
-
-**Possible Mentors:** zetatwo@, Maksim Shudrak
-
-**Project Size**: 350h
-
-**Difficulty Rating**: Hard
 
 ## 5. Code Refactoring
 
