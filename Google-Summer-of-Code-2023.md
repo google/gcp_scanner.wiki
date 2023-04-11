@@ -54,23 +54,7 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 
 **Difficulty Rating**: Easy-Medium
 
-## 2. Parallelization
-
-**Idea Description**: GCP Scanner does not support parallel enumeration of GCP resources and parallel scanning of GCP targets. This project is aimed to address this shortcoming. There might also be a need to perform light-weight refactoring to enable parallelization.
-
-**Applicant Considerations:** The project is good for candidates who want to get experience with software parallelization in Python. 
-
-**Expected Outcome**: GCP Scanner supports both parallel scanning of GCP resources and scan target parallelism.
-
-**Preferred Skills**: Python, good understanding of software parallelism.
-
-**Possible Mentors:** Maksim Shudrak, Benjamin Donnelly
-
-**Project Size**: 175h
-
-**Difficulty Rating**: Medium
-
-## 3. Results Visualization
+## 2. Results Visualization
 
 **Idea Description**: GCP scanner saves results in JSON files on disk. We currently recommend using [gron](https://github.com/tomnomnom/gron) Linux tool for parsing results in the terminal. This is not always convenient especially for large scans. In this project, the candidate is offered to implement a visualization tool capable of parsing and rendering GCP Scanner results in a convenient UI with search capabilities and ability to visualize interaction between GCP project resources. There are a couple of tools/frameworks to look for inspiration such as [neo4j in BloodHound](https://bloodhound.readthedocs.io/en/latest/data-analysis/bloodhound-gui.html), [cytoscape](https://cytoscape.org/) in [Azure Stormspotter](https://github.com/Azure/Stormspotter) or [GoJS for nmap in-browser results visualization](https://github.com/tedsluis/nmap). Another option would be to generate dot files for Graphviz and convert them into SVG with annotation and/or navigation. 
 
@@ -85,6 +69,22 @@ Please note that we follow [Google Python Coding Style Guide](https://google.git
 **Project Size**: 350h
 
 **Difficulty Rating**: Hard
+
+## 3. Parallelization
+
+**Idea Description**: GCP Scanner does not support parallel enumeration of GCP resources and parallel scanning of GCP targets. This project is aimed to address this shortcoming. There might also be a need to perform light-weight refactoring to enable parallelization.
+
+**Applicant Considerations:** The project is good for candidates who want to get experience with software parallelization in Python. 
+
+**Expected Outcome**: GCP Scanner supports both parallel scanning of GCP resources and scan target parallelism.
+
+**Preferred Skills**: Python, good understanding of software parallelism.
+
+**Possible Mentors:** Maksim Shudrak, Benjamin Donnelly
+
+**Project Size**: 175h
+
+**Difficulty Rating**: Medium
 
 ## 4. Code Refactoring
 
