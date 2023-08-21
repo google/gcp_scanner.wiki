@@ -15,4 +15,7 @@ In the previous iteration, the `crawl.py` file encompassed all the logic necessa
 ### Accepted PRs
 * [#159](https://github.com/google/gcp_scanner/pull/159)
 * [#160](https://github.com/google/gcp_scanner/pull/160)
-* #168
+* [#168](https://github.com/google/gcp_scanner/pull/168)
+* [#156](https://github.com/google/gcp_scanner/pull/156)
+* [#167](https://github.com/google/gcp_scanner/issues/167)
+* [#170](https://github.com/google/gcp_scanner/pull/170)
