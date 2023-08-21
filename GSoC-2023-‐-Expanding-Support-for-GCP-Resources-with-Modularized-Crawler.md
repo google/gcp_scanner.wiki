@@ -12,6 +12,8 @@ Furthermore, the existing structure consolidates the crawlers into a single file
 
 In the previous iteration, the `crawl.py` file encompassed all the logic necessary for data crawling from the GCP APIs. However, this project introduces a new crawl module, fundamentally transforming the approach. The introduction of this module enables the modularization of the existing crawler, significantly enhancing its maintainability. Furthermore, this refinement simplifies the process of implementing new crawlers. If you're intrigued by the intricacies of the implementation, feel free to explore [Epic: Refactor the Crawler for modularity and better maintainability](https://github.com/google/gcp_scanner/issues/153) for more in-depth details.
 
+### My contributions
+From the outset, I took a proactive approach by organizing tasks early on. I encountered a situation where the concept of code refactoring overlapped with the project of another GSoC contributor. To maintain a clear structure, I took the initiative to outline the plan and detailed all the corresponding subtasks. This proactive approach allowed me to work collaboratively with fellow participants, successfully addressing each subtask. Throughout the process, I consistently engaged in peer reviews and actively shared my insights.
 ### Accepted PRs
 * [#159](https://github.com/google/gcp_scanner/pull/159)
 * [#160](https://github.com/google/gcp_scanner/pull/160)
@@ -21,3 +23,4 @@ In the previous iteration, the `crawl.py` file encompassed all the logic necessa
 * [#170](https://github.com/google/gcp_scanner/pull/170)
 * [#179](https://github.com/google/gcp_scanner/pull/179)
 * [#184](https://github.com/google/gcp_scanner/pull/184)
+
