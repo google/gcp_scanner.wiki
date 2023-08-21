@@ -19,3 +19,5 @@ In the previous iteration, the `crawl.py` file encompassed all the logic necessa
 * [#156](https://github.com/google/gcp_scanner/pull/156)
 * [#167](https://github.com/google/gcp_scanner/issues/167)
 * [#170](https://github.com/google/gcp_scanner/pull/170)
+* [#179](https://github.com/google/gcp_scanner/pull/179)
+* [#184](https://github.com/google/gcp_scanner/pull/184)
