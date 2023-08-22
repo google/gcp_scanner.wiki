@@ -14,6 +14,7 @@ In the previous iteration, the `crawl.py` file encompassed all the logic necessa
 
 ### My contributions
 From the outset, I took a proactive approach by organizing tasks early on. I encountered a situation where the concept of code refactoring overlapped with the project of another GSoC contributor. To maintain a clear structure, I took the initiative to outline the plan and detailed all the corresponding subtasks. This proactive approach allowed me to work collaboratively with fellow participants, successfully addressing each subtask. Throughout the process, I consistently engaged in peer reviews and actively shared my insights.
+
 ### Accepted PRs
 * [#159](https://github.com/google/gcp_scanner/pull/159)
 * [#160](https://github.com/google/gcp_scanner/pull/160)
@@ -23,4 +24,14 @@ From the outset, I took a proactive approach by organizing tasks early on. I enc
 * [#170](https://github.com/google/gcp_scanner/pull/170)
 * [#179](https://github.com/google/gcp_scanner/pull/179)
 * [#184](https://github.com/google/gcp_scanner/pull/184)
+
+* [#189](https://github.com/google/gcp_scanner/pull/189)
+* [#214](https://github.com/google/gcp_scanner/pull/214)
+* [#220](https://github.com/google/gcp_scanner/pull/220)
+* [#232](https://github.com/google/gcp_scanner/pull/232)
+* [#233](https://github.com/google/gcp_scanner/pull/233)
+
+Furthermore, during the process of refactoring the crawler, it became apparent that we could enhance the `scanner.py` by eliminating repetitive `if-else` statements. Issue link [here](https://github.com/google/gcp_scanner/issues/227).
+
+* [#228](https://github.com/google/gcp_scanner/pull/228)
 
