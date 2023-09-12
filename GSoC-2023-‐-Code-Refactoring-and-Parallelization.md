@@ -11,7 +11,7 @@
 
 ## Summary
 
-### Parallization
+### Parallelization
 
 GCP Scanner didn't support parallel enumeration of GCP resources and parallel scanning of GCP targets. 
 
