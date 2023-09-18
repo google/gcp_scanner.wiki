@@ -1,20 +1,20 @@
 # Introduction
 
-Welcome to the GCP Scanner Google Summer of Code 2023! We are excited you are here and encourage you to read through our ideas list and consider applying to our organization. GCP Scanner is a relatively new project without large legacy code base. You will be able to learn and see how such type of projects grow and get an opportunity to influence that growth.
+Welcome to the GCP Scanner Google Summer of Code 2023! We are excited you are here and encourage you to read through our ideas list and consider applying to our organization. GCP Scanner is a relatively new project without a large legacy code base. You will be able to learn and see how such type of projects grow and get an opportunity to influence that growth.
 
-Our tool comprehensively covers various Google Cloud products and our ultimate goal is to cover all Google Cloud services. By working on that project, you will have a chance to get more familiar with Gogle Cloud along with improving the scanner and having open-source contribution experience.
+Our tool comprehensively covers various Google Cloud products and our ultimate goal is to cover all Google Cloud services. By working on that project, you will have a chance to get more familiar with Google Cloud along with improving the scanner and having open-source contribution experience.
 
 # Application Guideline
 
-The application process consist of the following steps:
+The application process consists of the following steps:
 
 1. Ask to join [GCP Scanner Google Group](https://groups.google.com/g/gcp-scanner).
 2. Get familiar with the scanner codebase and optionally submit PR for one of the issues described [here](https://github.com/google/gcp_scanner/issues).
 3. Choose the project you want to work on from the [list](https://github.com/google/gcp_scanner/wiki/Google-Summer-of-Code-2023#ideas-description).
-4. Submit the application/proposal for selected project including all requirements at the Google Summer of Code 2023 Site. Please use the template provided below.
-5. If you have any questions you can reach out project organizers in the [GCP Scanner Google Group](https://groups.google.com/g/gcp-scanner).
+4. Submit the application/proposal for the selected project including all requirements at the Google Summer of Code 2023 Site. Please use the template provided below.
+5. If you have any questions you can reach out to project organizers in the [GCP Scanner Google Group](https://groups.google.com/g/gcp-scanner).
 
-We strongly encourage potential applicants to get familiar with GCP Scanner codebase and contribute to one of the [Good First Issue](https://github.com/google/gcp_scanner/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) listed.
+We strongly encourage potential applicants to get familiar with the GCP Scanner codebase and contribute to one of the [Good First Issue](https://github.com/google/gcp_scanner/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) listed.
 
 ## Application Template
 ```
