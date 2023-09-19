@@ -9,7 +9,7 @@
 
 - **Name** - Yahia ([@yahia3200](https://github.com/yahia3200))
 - **Organisation** - [GCP Scanner](https://summerofcode.withgoogle.com/programs/2023/organizations/gcp-scanner)
-- **Mentors** - Maksim Shudrak ([@mshudrak](https://github.com/mshudrak)) Carl Svensson ([@ZetaTwo](https://github.com/ZetaTwo))
+- **Mentors** - Carl Svensson ([@ZetaTwo](https://github.com/ZetaTwo)) Maksim Shudrak ([@mshudrak](https://github.com/mshudrak))
 - **Project** - Results Visualization For GCP Scanner Output
 - **Proposal** - [link to proposal](https://summerofcode.withgoogle.com/programs/2023/projects/yNwMCgJJ)
 
