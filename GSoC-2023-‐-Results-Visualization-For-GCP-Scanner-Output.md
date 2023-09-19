@@ -1,9 +1,29 @@
-# Project Information
+## Project Information
 
-# Introduction
+## Introduction
 
-# My Contribution
+## My Contribution
 
-# PR List
+## PR List
 
-# Future Work
+| PR                                                               | Description                                               |
+| -----------------------------------------------------------------| --------------------------------------------------------- |
+| [`#187`](https://github.com/google/gcp_scanner/pull/187)         | Hello World from GCP Scanner Visualizer                   |
+| [`#197`](https://github.com/google/gcp_scanner/pull/197)         | feat: Add Layout for Resources Page                       |
+| [`#236`](https://github.com/google/gcp_scanner/pull/236)         | Adding initial Typescript types for resources             |
+| [`#244`](https://github.com/google/gcp_scanner/pull/244)         | feat: adding and removing output files to viz tool        |
+| [`#251`](https://github.com/google/gcp_scanner/pull/251)         | fix: use MANIFEST.in for controlling files in the distribution |
+| [`#252`](https://github.com/google/gcp_scanner/pull/252)         | feat: Add search through resources functionality               |
+| [`#262`](https://github.com/google/gcp_scanner/pull/262)         | feat: Extend parser to parse most of resources                 |
+| [`#263`](https://github.com/google/gcp_scanner/pull/263)         | feat: add sort and search functionalities                      |
+| [`#264`](https://github.com/google/gcp_scanner/pull/264)         | feat: Add Details Drawer to Resources Cards                    |
+| [`#270`](https://github.com/google/gcp_scanner/pull/270)         | feat: Add Parsing and Visualizing IAM Policy Roles             |
+| [`#274`](https://github.com/google/gcp_scanner/pull/274)         | feat: Add Searching in IAM roles using email                         |
+| [`#275`](https://github.com/google/gcp_scanner/pull/275)         | feat: Filter resources and IAM roles using projects            |
+| [`#280`](https://github.com/google/gcp_scanner/pull/280)         | chore: Replace flask with http.server python module for serving visualization tool |
+| [`#281`](https://github.com/google/gcp_scanner/pull/281)         | docs: Add visualization tool usage in readme                         |
+| [`#282`](https://github.com/google/gcp_scanner/pull/282)         | feat: Add results visualization tool for GCP scanner        |
+| [`#285`](https://github.com/google/gcp_scanner/pull/285)         | fix: Handle new output file format                 |
+| [`#286`](https://github.com/google/gcp_scanner/pull/286)         | docs: Adding documentation for visualization tool       |
+
+## Future Work
