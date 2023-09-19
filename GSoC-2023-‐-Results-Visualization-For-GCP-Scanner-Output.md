@@ -1,3 +1,10 @@
+# Results Visualization For GCP Scanner Output
+
+<div align='center' display='flex'>
+<img src="https://upload.wikimedia.org/wikipedia/commons/0/08/GSoC_logo.svg">
+<img src="https://raw.githubusercontent.com/google/gcp_scanner/main/misc/gcp_scanner_logo.png">
+</div>
+
 ## Project Information
 
 ## Introduction
