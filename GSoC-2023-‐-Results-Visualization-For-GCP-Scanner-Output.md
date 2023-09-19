@@ -15,6 +15,8 @@
 
 ## Introduction
 
+This project aims to implement a web single-page application to visualize the output of the GCP scanner tool. The app should help the users visualize the GCP scanner results in a user-friendly way while also providing the ability to filter and search the results based on their needs. The app should also integrate easily with the GCP scanner package and add little to no new dependencies.
+
 ## My Contribution
 
 ## PR List
@@ -40,3 +42,4 @@
 | [`#286`](https://github.com/google/gcp_scanner/pull/286)         | docs: Adding documentation for visualization tool       |
 
 ## Future Work
+
