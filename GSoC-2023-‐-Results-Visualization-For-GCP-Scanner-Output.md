@@ -19,6 +19,20 @@ This project aims to implement a web single-page application to visualize the ou
 
 ## My Contribution
 
+My contributions can be summarized as follows:
+
+1. Design UI for the visualization tool.
+2. Parse the output of the GCP scanner with typescript.
+3. Implement the visualization tool UI using React.
+4. Integrate the visualization tool with the GCP scanner package.
+
+## Final Output
+
+You can find the final output of the visualization tool through the following link:
+
+- [Visualization Tool Technical Documentation](https://github.com/google/gcp_scanner/blob/main/visualization_tool/docs/DOC.md)
+- [Visualization Tool Usage Guide](https://github.com/google/gcp_scanner/blob/main/visualization_tool/docs/USAGE.md)
+
 ## PR List
 
 | PR                                                               | Description                                               |
@@ -45,3 +59,8 @@ This project aims to implement a web single-page application to visualize the ou
 
 ## Future Work
 
+Here are some ideas for future work on the visualization tool:
+
+- Add more resources to the visualization tool.
+- Add more filters and search options.
+- Add a testing framework for the visualization tool.
