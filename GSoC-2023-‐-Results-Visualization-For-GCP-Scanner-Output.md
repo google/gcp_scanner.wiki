@@ -40,6 +40,8 @@ This project aims to implement a web single-page application to visualize the ou
 | [`#282`](https://github.com/google/gcp_scanner/pull/282)         | feat: Add results visualization tool for GCP scanner        |
 | [`#285`](https://github.com/google/gcp_scanner/pull/285)         | fix: Handle new output file format                 |
 | [`#286`](https://github.com/google/gcp_scanner/pull/286)         | docs: Adding documentation for visualization tool       |
+| [`#288`](https://github.com/google/gcp_scanner/pull/288)         |feat: Easier flow for uploading files to the visualizer       |
+| [`#289`](https://github.com/google/gcp_scanner/pull/289)         | feat: Edits to the resource's and role's UI |
 
 ## Future Work
 
